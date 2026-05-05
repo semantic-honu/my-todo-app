@@ -25,7 +25,7 @@ RUN ./gradlew build --no-daemon -x test
 
 # --- 実行ステージ ---
 # JREのみを含む軽量なイメージをベースにする
-FROM openjdk:21-slim
+FROM eclipse-temurin:21-jre-jammy
 
 # 作業ディレクトリを設定
 WORKDIR /app
